@@ -6,6 +6,9 @@
 
 # Banners CLI
 
+> [!WARNING]
+> **Abandoned.** banners-cli is replaced by **[banners-rust](https://github.com/jeffersongoncalves/banners-rust)**: the same `banners` command as one native `banners.exe`, no PHP (or php-gd) needed, reading the same `~/.banners-cli/config.json`. Install it with `scoop bucket add banners-rust https://github.com/jeffersongoncalves/banners-rust` then `scoop install banners-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/banners-rust/releases). Run `composer global remove jeffersongoncalves/banners-cli` first so the two `banners` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 <p align="center">
